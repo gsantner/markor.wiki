@@ -8,7 +8,6 @@ My latest project is now on F-Droid - **Markor**. Markdown Editor for notes and 
 📚 Notebook in Documents or custom folder  
 📖 Notebook with subfolder support  
 📄 Edit markdown files from e.g. filemanager  
-🔏 Set a pin or password to start the app  
 🔲 Dark and Light theme  
 📜 Allows to set language other than system setting   
 
