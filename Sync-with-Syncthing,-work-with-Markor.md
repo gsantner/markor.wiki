@@ -18,7 +18,7 @@ Then, all you need to do is tell Marker where to look for and save files:
 
 
 
-# Detailed Guide
+# Advanced Guide
 
 This is an wiki article written by the community member [@tengucrow (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-427037466), used applications are Syncthing (Android), Syncthing (Desktop) and Markor (Android).
 
@@ -32,22 +32,24 @@ I prefer keep separate folder for texts (`~/text` at desktop, and `~/text` aka `
 
 For desktop linux I install syncthing by default repo (`sudo apt install syncthing`), start it and set it up via browser interface (http://127.0.0.1:8384/). I use "homebrew" selftuned Openbox install, so syncthing run at start via `~/.config/openbox/autostart.sh` (added there `(syncthing -no-browser) &`).
 
-![screenshot_2018-10-04 firefly syncthing](https://user-images.githubusercontent.com/17335453/46480070-1fda8980-c7f9-11e8-979f-b94fbae77bcc.png)
 
-![screenshot_2018-10-04 firefly syncthing3](https://user-images.githubusercontent.com/17335453/46480089-2bc64b80-c7f9-11e8-82bf-af4048b007f7.png)
 
-![screenshot_2018-10-04 firefly syncthing 1](https://user-images.githubusercontent.com/17335453/46480106-31bc2c80-c7f9-11e8-9b94-8a0aa04e6b6f.png)
+<div style="display:flex;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480070-1fda8980-c7f9-11e8-979f-b94fbae77bcc.png" width="19%" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480089-2bc64b80-c7f9-11e8-82bf-af4048b007f7.png" width="19%" style="margin-left:10px;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480106-31bc2c80-c7f9-11e8-9b94-8a0aa04e6b6f.png" width="19%" style="margin-left:10px;" >
+</div>
 
 
 For android phone I get syncthing from [f-droid.org](https://f-droid.org/packages/com.nutomic.syncthingandroid/) and connect it with desktop.
 
-![screenshot_2018-10-04-16-49-27-091_com nutomic syncthingandroid___low](https://user-images.githubusercontent.com/17335453/46480863-c1aea600-c7fa-11e8-9f2c-cbd0fb7d25ef.png)
+<div style="display:flex;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480863-c1aea600-c7fa-11e8-9f2c-cbd0fb7d25ef.png" width="19%" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480882-cc693b00-c7fa-11e8-9b3d-8c9625ef8759.png" width="19%" style="margin-left:10px;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480927-e145ce80-c7fa-11e8-88c6-c77f151c281a.png" width="19%" style="margin-left:10px;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480908-d723d000-c7fa-11e8-8572-1ef0f3d2817c.png" width="19%" style="margin-left:10px;" >
+</div>
 
-![screenshot_2018-10-04-16-49-42-403_com nutomic syncthingandroid__low](https://user-images.githubusercontent.com/17335453/46480882-cc693b00-c7fa-11e8-9b3d-8c9625ef8759.png)
-
-![screenshot_2018-10-04-16-49-54-367_com nutomic syncthingandroid__low](https://user-images.githubusercontent.com/17335453/46480908-d723d000-c7fa-11e8-8572-1ef0f3d2817c.png)
-
-![screenshot_2018-10-04-16-50-00-443_com nutomic syncthingandroid__low](https://user-images.githubusercontent.com/17335453/46480927-e145ce80-c7fa-11e8-88c6-c77f151c281a.png)
 
 
 
