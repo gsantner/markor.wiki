@@ -1,4 +1,6 @@
-This is an wiki article written by the community member [@goldmanm (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-440898433), used Android apps are NextCloud v3.3.2 and Markor v1.4.
+# Quick Guide
+
+This is an wiki article written by Markor community member [@goldmanm (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-440898433), used applications include NextCloud v3.3.2, a filemanager and Markor v1.4.
 
 -----------
 
