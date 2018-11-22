@@ -1,6 +1,6 @@
 # Quick Guide
 
-This is an wiki article written by the community member [@wmww (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-433652981), used applications are Syncthing (Android), Syncthing (Desktop) and Markor (Android).
+This is an wiki article written by Markor community member [@wmww (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-433652981), used applications inlcude Syncthing (Android), Syncthing (Desktop) and Markor (Android).
 
 -----------
 
