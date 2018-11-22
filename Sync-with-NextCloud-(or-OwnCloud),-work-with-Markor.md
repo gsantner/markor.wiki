@@ -1,6 +1,6 @@
-To sync your markor files using NextCloud, you will need a NextCloud app to sync with your NextCloud account. One app you can use is NextCloud available on F-droid or Google play. Once you have the NextCloud app installed, you will need to log in with your NextCloud account.
+To sync your Markor files using NextCloud, you will need a NextCloud app to sync with your NextCloud account. One app you can use is NextCloud available on [F-Droid](https://f-droid.org/app/com.nextcloud.client) or [Google Play](https://play.google.com/store/apps/details?id=com.nextcloud.client). Once you have the NextCloud app installed, you will need to log in with your NextCloud account.
 
-The next step is to determine which directory your NextCloud files are syncted to. In the NextCloud app menu, click on Settings. Note the path listed under Storage Path, since we will make this the directory where Markor saves your files. The default path is \storage\emulated\0\Android\media\com.nextcloud.client.
+The next step is to determine which directory your NextCloud files are synced to. In the NextCloud app menu, click on Settings. Note the path listed under Storage Path, since we will make this the directory where Markor saves your files. The default path is `\storage\emulated\0\Android\media\com.nextcloud.client`.
 
 Now, if you want to use the same files currently in Markor, you will need to move the files. Your Markor files are stored by the directories described in the Markor menu -> Settings -> App-wide -> Save location. You can use a file manager app to move them from the specified directory in Markor to the directory which NextCloud syncs.
 
