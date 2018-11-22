@@ -20,7 +20,7 @@ Then, all you need to do is tell Marker where to look for and save files:
 
 # Advanced Guide
 
-This is an wiki article written by the community member [@tengucrow (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-427037466), used applications are Syncthing (Android), Syncthing (Desktop) and Markor (Android).
+This is an wiki article written by Markor community member [@tengucrow (on GitHub)](https://github.com/gsantner/markor/issues/358#issuecomment-427037466), used applications are Syncthing (Android), Syncthing (Desktop) and Markor (Android).
 
 -----------
 
