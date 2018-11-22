@@ -35,9 +35,9 @@ For desktop linux I install syncthing by default repo (`sudo apt install syncthi
 
 
 <div style="display:flex;" >
-	<img src="https://user-images.githubusercontent.com/17335453/46480070-1fda8980-c7f9-11e8-979f-b94fbae77bcc.png" width="19%" >
-	<img src="https://user-images.githubusercontent.com/17335453/46480089-2bc64b80-c7f9-11e8-82bf-af4048b007f7.png" width="19%" style="margin-left:10px;" >
-	<img src="https://user-images.githubusercontent.com/17335453/46480106-31bc2c80-c7f9-11e8-9b94-8a0aa04e6b6f.png" width="19%" style="margin-left:10px;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480070-1fda8980-c7f9-11e8-979f-b94fbae77bcc.png" width="45%" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480089-2bc64b80-c7f9-11e8-82bf-af4048b007f7.png" width="45%" style="margin-left:10px;" >
+	<img src="https://user-images.githubusercontent.com/17335453/46480106-31bc2c80-c7f9-11e8-9b94-8a0aa04e6b6f.png" width="45%" style="margin-left:10px;" >
 </div>
 
 
